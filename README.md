@@ -1,0 +1,1 @@
+# newcockpit-nifty
